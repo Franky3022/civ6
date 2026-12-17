@@ -55,3 +55,9 @@ INSERT INTO TraitModifiers (TraitType,ModifierId) VALUES ('TRAIT_LSM_TANG', 'LSM
 INSERT INTO Modifiers (ModifierId,ModifierType) VALUES ('LSM_TITLE', 'MODIFIER_PLAYER_ADJUST_GOVERNOR_POINTS');
 INSERT INTO ModifierArguments (ModifierId,Name,Value) VALUES ('LSM_TITLE', 'Delta', '1');
 UPDATE Modifiers SET RunOnce=1,Permanent=1 WHERE ModifierId='LSM_TITLE';
+
+-- Static full-length scene for diplomacy, separate foreground for loading.
+INSERT OR REPLACE INTO DiplomacyInfo(Type,BackgroundImage)
+VALUES ('LEADER_LSM_TANG','LSM_Changan');
+INSERT OR REPLACE INTO LoadingInfo(LeaderType,ForegroundImage,BackgroundImage,LeaderText,PlayDawnOfManAudio)
+VALUES ('LEADER_LSM_TANG','LSM_Tang_Portrait','LEADER_QIN_BACKGROUND','LOC_LSM_DESC',0);
