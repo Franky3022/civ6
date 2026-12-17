@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Mod id="c4cb3010-7f65-5780-9908-1df8c3c9b845" version="1">
+  <Properties>
+    <Name>中国 · 虎蹲炮强化</Name>
+    <Description>替代弩手，射程2。贴身射击与近战防御获得加成。</Description>
+    <Teaser>替代弩手，射程2。贴身射击与近战防御获得加成。</Teaser>
+    <Authors>Codex</Authors>
+    <CompatibleVersions>2.0</CompatibleVersions>
+  </Properties>
+  <FrontEndActions>
+    <UpdateText id="TigerFrontEndActionsUpdateText">
+      <Properties>
+        <LoadOrder>300</LoadOrder>
+      </Properties>
+      <File>Text.sql</File>
+    </UpdateText>
+  </FrontEndActions>
+  <InGameActions>
+    <UpdateText id="TigerInGameActionsUpdateText">
+      <Properties>
+        <LoadOrder>300</LoadOrder>
+      </Properties>
+      <File>Text.sql</File>
+    </UpdateText>
+    <UpdateDatabase id="TigerInGameActionsUpdateDatabase">
+      <Properties>
+        <LoadOrder>300</LoadOrder>
+      </Properties>
+      <File>Game.sql</File>
+    </UpdateDatabase>
+  </InGameActions>
+  <Files>
+    <File>Game.sql</File>
+    <File>Text.sql</File>
+  </Files>
+</Mod>

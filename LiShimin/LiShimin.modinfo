@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Mod id="a9343fbe-7675-58ed-8234-0922b2d9d8e0" version="1">
+  <Properties>
+    <Name>中国领袖 · 李世民</Name>
+    <Description>贞观之治与玄甲军。请使用风云变幻规则。</Description>
+    <Teaser>贞观之治与玄甲军。请使用风云变幻规则。</Teaser>
+    <Authors>Codex</Authors>
+    <CompatibleVersions>2.0</CompatibleVersions>
+  </Properties>
+  <Dependencies>
+    <Mod id="4873eb62-8ccc-4574-b784-dda455e74e68" title="Gathering Storm" />
+  </Dependencies>
+  <FrontEndActions>
+    <UpdateText id="LiShiminFrontEndActionsUpdateText">
+      <Properties>
+        <LoadOrder>250</LoadOrder>
+      </Properties>
+      <File>Text.sql</File>
+    </UpdateText>
+    <UpdateColors id="LiShiminFrontEndActionsUpdateColors">
+      <Properties>
+        <LoadOrder>250</LoadOrder>
+      </Properties>
+      <File>Colors.sql</File>
+    </UpdateColors>
+    <UpdateIcons id="LiShiminFrontEndActionsUpdateIcons">
+      <Properties>
+        <LoadOrder>250</LoadOrder>
+      </Properties>
+      <File>Icons.sql</File>
+    </UpdateIcons>
+    <UpdateDatabase id="LiShiminFrontEndActionsUpdateDatabase">
+      <Properties>
+        <LoadOrder>250</LoadOrder>
+      </Properties>
+      <File>Setup.sql</File>
+    </UpdateDatabase>
+  </FrontEndActions>
+  <InGameActions>
+    <UpdateText id="LiShiminInGameActionsUpdateText">
+      <Properties>
+        <LoadOrder>250</LoadOrder>
+      </Properties>
+      <File>Text.sql</File>
+    </UpdateText>
+    <UpdateColors id="LiShiminInGameActionsUpdateColors">
+      <Properties>
+        <LoadOrder>250</LoadOrder>
+      </Properties>
+      <File>Colors.sql</File>
+    </UpdateColors>
+    <UpdateIcons id="LiShiminInGameActionsUpdateIcons">
+      <Properties>
+        <LoadOrder>250</LoadOrder>
+      </Properties>
+      <File>Icons.sql</File>
+    </UpdateIcons>
+    <UpdateDatabase id="LiShiminInGameActionsUpdateDatabase">
+      <Properties>
+        <LoadOrder>250</LoadOrder>
+      </Properties>
+      <File>Game.sql</File>
+    </UpdateDatabase>
+    <AddGameplayScripts id="LiShiminInGameActionsAddGameplayScripts">
+      <Properties>
+        <LoadOrder>250</LoadOrder>
+      </Properties>
+      <File>Capital.lua</File>
+    </AddGameplayScripts>
+  </InGameActions>
+  <Files>
+    <File>Capital.lua</File>
+    <File>Colors.sql</File>
+    <File>Game.sql</File>
+    <File>Icons.sql</File>
+    <File>Setup.sql</File>
+    <File>Text.sql</File>
+  </Files>
+</Mod>
