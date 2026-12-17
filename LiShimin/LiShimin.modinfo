@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
-<Mod id="a9343fbe-7675-58ed-8234-0922b2d9d8e0" version="2">
+<Mod id="a9343fbe-7675-58ed-8234-0922b2d9d8e0" version="3">
   <Properties>
-    <Name>中国领袖 · 李世民 v2</Name>
+    <Name>中国领袖 · 李世民 v3</Name>
     <Description>贞观之治与玄甲军。请使用风云变幻规则。</Description>
     <Teaser>贞观之治与玄甲军。请使用风云变幻规则。</Teaser>
     <Authors>Codex</Authors>
@@ -11,6 +11,38 @@
     <Mod id="4873eb62-8ccc-4574-b784-dda455e74e68" title="Gathering Storm" />
   </Dependencies>
   <FrontEndActions>
+    <ImportFiles id="LSMArtFrontEndActions">
+      <File>LSM_Tang_100.dds</File>
+      <File>LSM_Tang_110.dds</File>
+      <File>LSM_Tang_128.dds</File>
+      <File>LSM_Tang_20.dds</File>
+      <File>LSM_Tang_200.dds</File>
+      <File>LSM_Tang_22.dds</File>
+      <File>LSM_Tang_24.dds</File>
+      <File>LSM_Tang_256.dds</File>
+      <File>LSM_Tang_26.dds</File>
+      <File>LSM_Tang_30.dds</File>
+      <File>LSM_Tang_32.dds</File>
+      <File>LSM_Tang_36.dds</File>
+      <File>LSM_Tang_38.dds</File>
+      <File>LSM_Tang_40.dds</File>
+      <File>LSM_Tang_44.dds</File>
+      <File>LSM_Tang_45.dds</File>
+      <File>LSM_Tang_48.dds</File>
+      <File>LSM_Tang_50.dds</File>
+      <File>LSM_Tang_52.dds</File>
+      <File>LSM_Tang_54.dds</File>
+      <File>LSM_Tang_55.dds</File>
+      <File>LSM_Tang_56.dds</File>
+      <File>LSM_Tang_60.dds</File>
+      <File>LSM_Tang_64.dds</File>
+      <File>LSM_Tang_70.dds</File>
+      <File>LSM_Tang_72.dds</File>
+      <File>LSM_Tang_80.dds</File>
+      <File>LSM_Tang_90.dds</File>
+      <File>LSM_Tang_96.dds</File>
+      <File>LSM_Tang_Portrait.dds</File>
+    </ImportFiles>
     <UpdateText id="LiShiminFrontEndActionsUpdateText">
       <Properties>
         <LoadOrder>250</LoadOrder>
@@ -37,6 +69,38 @@
     </UpdateDatabase>
   </FrontEndActions>
   <InGameActions>
+    <ImportFiles id="LSMArtInGameActions">
+      <File>LSM_Tang_100.dds</File>
+      <File>LSM_Tang_110.dds</File>
+      <File>LSM_Tang_128.dds</File>
+      <File>LSM_Tang_20.dds</File>
+      <File>LSM_Tang_200.dds</File>
+      <File>LSM_Tang_22.dds</File>
+      <File>LSM_Tang_24.dds</File>
+      <File>LSM_Tang_256.dds</File>
+      <File>LSM_Tang_26.dds</File>
+      <File>LSM_Tang_30.dds</File>
+      <File>LSM_Tang_32.dds</File>
+      <File>LSM_Tang_36.dds</File>
+      <File>LSM_Tang_38.dds</File>
+      <File>LSM_Tang_40.dds</File>
+      <File>LSM_Tang_44.dds</File>
+      <File>LSM_Tang_45.dds</File>
+      <File>LSM_Tang_48.dds</File>
+      <File>LSM_Tang_50.dds</File>
+      <File>LSM_Tang_52.dds</File>
+      <File>LSM_Tang_54.dds</File>
+      <File>LSM_Tang_55.dds</File>
+      <File>LSM_Tang_56.dds</File>
+      <File>LSM_Tang_60.dds</File>
+      <File>LSM_Tang_64.dds</File>
+      <File>LSM_Tang_70.dds</File>
+      <File>LSM_Tang_72.dds</File>
+      <File>LSM_Tang_80.dds</File>
+      <File>LSM_Tang_90.dds</File>
+      <File>LSM_Tang_96.dds</File>
+      <File>LSM_Tang_Portrait.dds</File>
+    </ImportFiles>
     <UpdateText id="LiShiminInGameActionsUpdateText">
       <Properties>
         <LoadOrder>250</LoadOrder>
@@ -75,5 +139,35 @@
     <File>Icons.sql</File>
     <File>Setup.sql</File>
     <File>Text.sql</File>
+    <File>LSM_Tang_100.dds</File>
+    <File>LSM_Tang_110.dds</File>
+    <File>LSM_Tang_128.dds</File>
+    <File>LSM_Tang_20.dds</File>
+    <File>LSM_Tang_200.dds</File>
+    <File>LSM_Tang_22.dds</File>
+    <File>LSM_Tang_24.dds</File>
+    <File>LSM_Tang_256.dds</File>
+    <File>LSM_Tang_26.dds</File>
+    <File>LSM_Tang_30.dds</File>
+    <File>LSM_Tang_32.dds</File>
+    <File>LSM_Tang_36.dds</File>
+    <File>LSM_Tang_38.dds</File>
+    <File>LSM_Tang_40.dds</File>
+    <File>LSM_Tang_44.dds</File>
+    <File>LSM_Tang_45.dds</File>
+    <File>LSM_Tang_48.dds</File>
+    <File>LSM_Tang_50.dds</File>
+    <File>LSM_Tang_52.dds</File>
+    <File>LSM_Tang_54.dds</File>
+    <File>LSM_Tang_55.dds</File>
+    <File>LSM_Tang_56.dds</File>
+    <File>LSM_Tang_60.dds</File>
+    <File>LSM_Tang_64.dds</File>
+    <File>LSM_Tang_70.dds</File>
+    <File>LSM_Tang_72.dds</File>
+    <File>LSM_Tang_80.dds</File>
+    <File>LSM_Tang_90.dds</File>
+    <File>LSM_Tang_96.dds</File>
+    <File>LSM_Tang_Portrait.dds</File>
   </Files>
 </Mod>
